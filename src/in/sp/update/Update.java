@@ -10,7 +10,7 @@ public class Update {
 		// TODO Auto-generated method stub
                      String url = "jdbc:mysql://localhost:3306/jdbc_db";
                      String userName = "root";
-                     String password = "Mycareerinjava@2026";
+                     String password = "password";
                      Connection con ;
                      PreparedStatement ps;
                      
